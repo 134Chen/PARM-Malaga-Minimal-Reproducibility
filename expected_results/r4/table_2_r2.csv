@@ -1,0 +1,14 @@
+model,model_label,VO2_mlkg_min,VE,RER
+baseline,"Linear baseline (speed, elapsed time, HR)",0.833740,0.803156,0.468030
+strict_multiplicative,Strict multiplicative feature,0.831589,0.804353,0.468527
+relaxed_multiplicative,PARM,0.838330,0.804520,0.471423
+efficiency_strong_baseline,Rolling efficiency/HR–speed composite,0.838050,0.804669,0.475115
+additive_phi,Additive bounded state,0.837304,0.804429,0.473644
+formula_gain_additive,Additive reference gain,0.837285,0.804404,0.473363
+cumulative_raw_additive,Additive raw cumulative HR load,0.837329,0.804292,0.472417
+cumulative_phi_additive,Additive bounded cumulative HR load,0.837400,0.804328,0.472850
+cumulative_multiplicative,Multiplicative cumulative HR load,0.831019,0.804450,0.468610
+nonlinear_elapsed_time_only,Nonlinear elapsed-time-only spline,0.772208,0.718137,0.422071
+nonlinear_baseline_spline,"Nonlinear baseline spline (speed, time, HR)",0.843284,0.806904,0.484966
+nonlinear_history_spline,Nonlinear history spline,0.843219,0.806554,0.485684
+nonlinear_interaction_spline,Nonlinear speed-by-history interaction spline,0.843897,0.806363,0.486269
