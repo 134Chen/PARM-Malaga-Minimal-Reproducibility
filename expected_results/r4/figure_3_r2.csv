@@ -1,0 +1,40 @@
+target,model,figure_label,unit,mean,sample_sd,point_label
+VO2_mlkg_min,nonlinear_interaction_spline,Interaction spline,dimensionless,0.8438967906,0.0005172126,0.8439
+VO2_mlkg_min,nonlinear_history_spline,History spline,dimensionless,0.8432193387,0.0004044313,0.8432
+VO2_mlkg_min,nonlinear_baseline_spline,Baseline spline,dimensionless,0.8432838099,0.0002283407,0.8433
+VO2_mlkg_min,relaxed_multiplicative,PARM,dimensionless,0.8383301684,0.0002429893,0.8383
+VO2_mlkg_min,efficiency_strong_baseline,Rolling-efficiency composite,dimensionless,0.8380504520,0.0002434807,0.8381
+VO2_mlkg_min,additive_phi,Additive bounded-state,dimensionless,0.8373043720,0.0002484066,0.8373
+VO2_mlkg_min,formula_gain_additive,Reference-gain additive,dimensionless,0.8372851330,0.0002491175,0.8373
+VO2_mlkg_min,cumulative_raw_additive,Cumulative-HR raw additive,dimensionless,0.8373288366,0.0002519260,0.8373
+VO2_mlkg_min,cumulative_phi_additive,Cumulative-HR bounded additive,dimensionless,0.8374000943,0.0002518771,0.8374
+VO2_mlkg_min,cumulative_multiplicative,Cumulative-HR multiplicative,dimensionless,0.8310191622,0.0002147678,0.8310
+VO2_mlkg_min,strict_multiplicative,Strict multiplication,dimensionless,0.8315892611,0.0002150830,0.8316
+VO2_mlkg_min,baseline,Linear baseline,dimensionless,0.8337401922,0.0002167702,0.8337
+VO2_mlkg_min,nonlinear_elapsed_time_only,Elapsed-time-only spline,dimensionless,0.7722080624,0.0001164542,0.7722
+VE,nonlinear_interaction_spline,Interaction spline,dimensionless,0.8063629602,0.0004326401,0.8064
+VE,nonlinear_history_spline,History spline,dimensionless,0.8065538848,0.0002957260,0.8066
+VE,nonlinear_baseline_spline,Baseline spline,dimensionless,0.8069037184,0.0003979436,0.8069
+VE,relaxed_multiplicative,PARM,dimensionless,0.8045204268,0.0004949875,0.8045
+VE,efficiency_strong_baseline,Rolling-efficiency composite,dimensionless,0.8046688007,0.0004295665,0.8047
+VE,additive_phi,Additive bounded-state,dimensionless,0.8044288398,0.0005198245,0.8044
+VE,formula_gain_additive,Reference-gain additive,dimensionless,0.8044040842,0.0005215347,0.8044
+VE,cumulative_raw_additive,Cumulative-HR raw additive,dimensionless,0.8042917512,0.0005078084,0.8043
+VE,cumulative_phi_additive,Cumulative-HR bounded additive,dimensionless,0.8043280259,0.0005062994,0.8043
+VE,cumulative_multiplicative,Cumulative-HR multiplicative,dimensionless,0.8044495509,0.0004158102,0.8044
+VE,strict_multiplicative,Strict multiplication,dimensionless,0.8043526149,0.0004251796,0.8044
+VE,baseline,Linear baseline,dimensionless,0.8031559103,0.0004474587,0.8032
+VE,nonlinear_elapsed_time_only,Elapsed-time-only spline,dimensionless,0.7181366141,0.0005056590,0.7181
+RER,nonlinear_interaction_spline,Interaction spline,dimensionless,0.4862692069,0.0010058328,0.4863
+RER,nonlinear_history_spline,History spline,dimensionless,0.4856837823,0.0009177332,0.4857
+RER,nonlinear_baseline_spline,Baseline spline,dimensionless,0.4849664337,0.0006594780,0.4850
+RER,relaxed_multiplicative,PARM,dimensionless,0.4714226724,0.0006938988,0.4714
+RER,efficiency_strong_baseline,Rolling-efficiency composite,dimensionless,0.4751148266,0.0006265612,0.4751
+RER,additive_phi,Additive bounded-state,dimensionless,0.4736438938,0.0006618292,0.4736
+RER,formula_gain_additive,Reference-gain additive,dimensionless,0.4733628085,0.0006607472,0.4734
+RER,cumulative_raw_additive,Cumulative-HR raw additive,dimensionless,0.4724166160,0.0006768948,0.4724
+RER,cumulative_phi_additive,Cumulative-HR bounded additive,dimensionless,0.4728503054,0.0006785274,0.4729
+RER,cumulative_multiplicative,Cumulative-HR multiplicative,dimensionless,0.4686102914,0.0005557517,0.4686
+RER,strict_multiplicative,Strict multiplication,dimensionless,0.4685268357,0.0005506286,0.4685
+RER,baseline,Linear baseline,dimensionless,0.4680298221,0.0005321369,0.4680
+RER,nonlinear_elapsed_time_only,Elapsed-time-only spline,dimensionless,0.4220708129,0.0011257312,0.4221
