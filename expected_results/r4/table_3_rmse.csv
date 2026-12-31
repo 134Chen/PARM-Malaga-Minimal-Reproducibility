@@ -1,0 +1,14 @@
+model,model_label,VO2_mlkg_min,VE,RER
+baseline,"Linear baseline (speed, elapsed time, HR)",5.2336 ± 0.0034,14.7056 ± 0.0167,0.107179 ± 0.000054
+strict_multiplicative,Strict multiplicative feature,5.2674 ± 0.0034,14.6608 ± 0.0159,0.107129 ± 0.000055
+relaxed_multiplicative,PARM,5.1609 ± 0.0039,14.6545 ± 0.0185,0.106836 ± 0.000070
+efficiency_strong_baseline,Rolling efficiency/HR–speed composite,5.1653 ± 0.0039,14.6490 ± 0.0161,0.106463 ± 0.000064
+additive_phi,Additive bounded state,5.1772 ± 0.0040,14.6580 ± 0.0195,0.106612 ± 0.000067
+formula_gain_additive,Additive reference gain,5.1775 ± 0.0040,14.6589 ± 0.0195,0.106640 ± 0.000067
+cumulative_raw_additive,Additive raw cumulative HR load,5.1768 ± 0.0040,14.6631 ± 0.0190,0.106736 ± 0.000068
+cumulative_phi_additive,Additive bounded cumulative HR load,5.1757 ± 0.0040,14.6618 ± 0.0190,0.106692 ± 0.000069
+cumulative_multiplicative,Multiplicative cumulative HR load,5.2763 ± 0.0034,14.6572 ± 0.0156,0.107120 ± 0.000056
+nonlinear_elapsed_time_only,Nonlinear elapsed-time-only spline,6.1260 ± 0.0016,17.5971 ± 0.0158,0.111713 ± 0.000109
+nonlinear_baseline_spline,"Nonlinear baseline spline (speed, time, HR)",5.0812 ± 0.0037,14.5649 ± 0.0150,0.105459 ± 0.000068
+nonlinear_history_spline,Nonlinear history spline,5.0822 ± 0.0066,14.5781 ± 0.0111,0.105385 ± 0.000094
+nonlinear_interaction_spline,Nonlinear speed-by-history interaction spline,5.0712 ± 0.0084,14.5853 ± 0.0163,0.105325 ± 0.000103
