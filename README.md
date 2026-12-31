@@ -1,30 +1,37 @@
-# PARM: Malaga minimal reproducibility package (R4)
+# PARM reproducibility materials (R5)
 
-[Download the analysis ZIP](PARM_Malaga_Minimal_Runnable_Analysis_Package.zip) and extract `PARM_Malaga_R4/`. The package reproduces the numerical results of the main 13-model Malaga comparison for oxygen uptake, ventilation and respiratory exchange ratio.
+This repository contains the public, non-proprietary materials that support the manuscript's reproducibility claims. It is organized as readable files rather than a release archive.
 
-| R4 main text | Result | Reference file under `expected_results/r4/` |
-| --- | --- | --- |
-| Table 2 (p. 14) | Mean participant-equal out-of-fold R² | `table_2_r2.csv` |
-| Figure 3 (p. 15) | Absolute R², means and ±1 SD | `figure_3_r2.csv` |
-| Table 3 (p. 16) | Participant-equal out-of-fold RMSE in original units, mean ± SD | `table_3_rmse.csv` |
-| Figure 4 (p. 16) | RMSE, means and ±1 SD | `figure_4_rmse.csv` |
+## What is included
 
-## Check the four outputs
+- `preprocessing/` contains the Endomondo cleaning implementation and the formula-neutral preparation scripts for the Malaga, Sheridan VO2 and lactate tables.
+- `analysis/reproduce_r4.py` and `expected_results/` provide a standard-library numerical check of the archived Malaga comparison summaries. The check validates 195 repeat-level records covering 13 model labels, 3 outcomes and 5 repeats, together with the split and stability audit files.
+- `examples/` contains the 15-row worked arithmetic example and its explanation.
+- `audit/` contains the reference-verification checklist and a public reproducibility-boundary note.
+- `requirements.txt` records the tested analysis environment used for the published numerical artifacts.
 
-From the extracted directory, run:
+## What is not included
+
+The raw datasets are not redistributed. Readers should obtain them from the cited providers under their terms. The frozen cleaned Malaga input is also not uploaded here.
+
+The proprietary PARM feature-construction, model-fitting and figure-generation implementation is not included because it is part of ongoing research. The public materials disclose the preprocessing protocol, model labels, parameters, split design, aggregation rules, expected numerical outputs and worked example. These materials support metric recalculation, preprocessing inspection and a bounded independent implementation. They do not claim complete end-to-end reproduction of every analysis or recovery of the proprietary implementation.
+
+## Numerical Malaga check
+
+Run from the repository root with Python 3.12 or a compatible Python 3 installation:
 
 ```sh
-python3.12 analysis/reproduce_r4.py --check
+python3 analysis/reproduce_r4.py --check
 ```
 
-This standard-library command aggregates the included 195 repeat-level records (13 models × 3 outcomes × 5 repeats), writes four CSVs to `r4_values/` and checks them against the reference files. SD is the sample standard deviation across five repeats. The two tables and two figures use the same underlying results in different row orders.
+The command reads `expected_results/repeat_metrics.csv`, reconstructs the four reported summary files in `r4_values/`, and checks them against `expected_results/r4/`. It does not fit models and does not require the dataset.
 
-## Rerun the models
+The expected output is four `PASS` lines. The checked results correspond to the participant-equal R2 and RMSE summaries reported for the 13-model Malaga comparison.
 
-For an independent fit, follow Section 2 of the enclosed `README.md`. The analysis starts from the frozen cleaned input (441,306 observations, 979 tests, 845 participants) and uses five repeats of six-fold participant-grouped cross-validation. After fitting, use the same aggregation script with `--input results/repeat_metrics.csv --output-dir results/r4 --check`. The ZIP includes the pinned requirements, analysis source, input provenance, expected results and file checksums.
+## Endomondo preprocessing
 
-## Scope
+The Endomondo cleaning procedure is part of data preprocessing and is provided independently of the proprietary PARM implementation. It documents the rule-based screen, Isolation Forest inputs and settings, point-level flagging, KNN imputation and workout-level eligibility filters. Running it requires the public Endomondo V2 input obtained from its provider. The reproducible frozen run flags and imputes 212,691 of 20,093,000 points. The historical cleaning report recorded 212,736 points. The historical pointwise mask and complete historical runtime environment were not retained, so the specific cause of that legacy discrepancy cannot be established. All reported R3 Endomondo analyses use the reproducible frozen preprocessing result.
 
-Supplementary Table S1 describes the model specifications and Supplementary Section 5 specifies the scope. The package reproduces the numbers in the four items above, not the graphics, the entire sensitivity analysis in Supplementary Figure S2, or the other datasets and analyses in the manuscript. The inner README gives the exact aggregation, precision, checks and limitations.
+## Versioning
 
-`SHA256SUMS.txt` next to the ZIP can be used to check the download. The [MIT license](LICENSE-CODE-MIT.txt) applies to analysis code only. The Malaga data retain their separate CC BY-NC-SA 4.0 terms; the full notice is `DATASET_LICENSE.txt` inside the ZIP.
+The repository's current state is identified by its Git commit. No DOI or permanent archive is claimed by this repository.

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these reproducibility materials, please cite the accompanying manuscript."
+title: "PARM reproducibility materials"
+type: software
+authors:
+  - name: "Chen, Youyang"
+version: "R5"
+repository-code: "https://github.com/134Chen/PARM-Malaga-Minimal-Reproducibility"
+license: MIT
+date-released: 2026-12-31

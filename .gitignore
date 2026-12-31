@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+r4_values/
+results/
